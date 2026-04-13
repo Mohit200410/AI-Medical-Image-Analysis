@@ -98,38 +98,3 @@ AI-Medical-Image-Analysis/
 ├── requirements.txt
 └── README.md
 ```
-
----
-
-## 📸 Results
-
-### 🟢 NORMAL Prediction
-
-![Normal](images/normal.png)
-
-### 🔴 PNEUMONIA Prediction
-
-![Pneumonia](images/pneumonia.png)
-
----
-
-## 🎯 Conclusion
-
-This project demonstrates how AI can assist in medical diagnosis by analyzing X-ray images and detecting diseases like Pneumonia.
-
-It showcases:
-
-* Deep Learning implementation
-* Image processing pipeline
-* Real-time AI deployment using Streamlit
-
----
-
-## 👩‍💻 Author
-
-**Yusra Sheikh**
-
----
-
-⭐ If you like this project, give it a star!
-
